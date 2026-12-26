@@ -3210,5 +3210,16 @@
         "Descrição": "BOTINA DE SEGURANÇA PRETO 40, PROTETOR PERNA PERNEIRA COURO",
         "Quantidade": "1, 1",
         "Código SAP": "1139802, 1116791"
+    },
+    {
+        "Nome": "Antônio Carlos de Almeida",
+        "Equipe (BTF)": "BTF3",
+        "Função": "Motorista",
+        "Frota": "Frota Leste",
+        "Matrícula": "37019498",
+        "Tipo": "CAMISA, CALÇA MASCULINA, EPI, PROTETOR, CALÇADO",
+        "Descrição": "CAMISA UNIFORME GG, CALÇA MASCULINA Nº 54, CAPA GG, PROTETOR AURICULAR PLUG SILICONE, BOTINA DE SEGURANÇA PRETO 44",
+        "Quantidade": "2, 2, 1, 1, 1",
+        "Código SAP": "1143270, 1143237, 1103164, 1111086, 1139806"
     }
 ]
